@@ -125,7 +125,7 @@
 function App() {
   // ── WEEK REGISTRY ──────────────────────────────────────────────────────────
   // Add a new entry here each Monday. Never remove old ones.
-  const WEEKS = ["2026-W38", "2026-W39", "2026-W42", "2026-W43", "2026-W44", "2026-W45", "2026-W46", "2026-W47"];
+  const WEEKS = ["2026-W38", "2026-W39", "2026-W42", "2026-W43", "2026-W44", "2026-W45", "2026-W46", "2026-W47", "2026-W48"];
 
   const WEEK_META = {
     "2026-W38": { label: "Week 38", scanDate: "16 Sep 2026" },
@@ -136,6 +136,7 @@ function App() {
     "2026-W45": { label: "Week 45", scanDate: "2 Nov 2026" },
     "2026-W46": { label: "Week 46", scanDate: "9 Nov 2026" },
     "2026-W47": { label: "Week 47", scanDate: "16 Nov 2026" },
+    "2026-W48": { label: "Week 48", scanDate: "23 Nov 2026" },
   };
 
   const WEEK_DATA = {
@@ -1057,6 +1058,555 @@ function App() {
         "getinspired": "Klarna/Kustom iframe checkout. 9 options. Product: https://www.getinspired.no/beauty/hudpleie/kroppspleie/handsape/meraki-winter-whisper-sape--lotion-gaveeske-mr-900002017-winter",
         "telenor": "Permanent manual check — BankID required at checkout.",
         "tise": "Marketplace. Scanned via Tise API (one listing per size tier). Instabox: Small 29, Medium 49 NOK; Large tier not found in the feed this week. Competitor prices unavailable without Norwegian IP."
+      }
+    },
+    "2026-W48": {
+      "clients": [
+        {
+          "id": "villoid",
+          "name": "Villoid",
+          "type": "single",
+          "url": "villoid.no",
+          "status": "success"
+        },
+        {
+          "id": "voice",
+          "name": "Voice",
+          "type": "group",
+          "url": "",
+          "status": "success",
+          "brands": [
+            {
+              "id": "match",
+              "name": "Match",
+              "url": "matchfashion.no",
+              "status": "success"
+            },
+            {
+              "id": "decades",
+              "name": "Decades",
+              "url": "decades.no",
+              "status": "success"
+            },
+            {
+              "id": "vic",
+              "name": "Vic",
+              "url": "vic.no",
+              "status": "success"
+            }
+          ]
+        },
+        {
+          "id": "getinspired",
+          "name": "Get Inspired",
+          "type": "single",
+          "url": "getinspired.no",
+          "status": "success"
+        },
+        {
+          "id": "bjorklund",
+          "name": "Bjørklund",
+          "type": "single",
+          "url": "bjorklund.no",
+          "status": "success"
+        },
+        {
+          "id": "tise",
+          "name": "Tise",
+          "type": "single",
+          "url": "tise.com",
+          "status": "partial"
+        },
+        {
+          "id": "ankerstjerne",
+          "name": "Ankerstjerne",
+          "type": "single",
+          "url": "ankerstjerne.no",
+          "status": "success"
+        },
+        {
+          "id": "telenor",
+          "name": "Telenor",
+          "type": "single",
+          "url": "telenor.no",
+          "status": "manual_needed"
+        }
+      ],
+      "allData": {
+        "villoid": [
+          {
+            "pos": 1,
+            "provider": "Posten",
+            "cat": "competitor",
+            "price": 29,
+            "days": "2–4 days",
+            "desc": "Posten - Til postkasse eller nærmeste utleveringssted — Leveres om 2–4 virkedager"
+          },
+          {
+            "pos": 2,
+            "provider": "Posten",
+            "cat": "competitor",
+            "price": 49,
+            "days": "2–4 days",
+            "desc": "Posten - Pakkeboks — Leveres om 2–4 virkedager"
+          },
+          {
+            "pos": 3,
+            "provider": "Instabox",
+            "cat": "instabee",
+            "price": 49,
+            "days": "2–3 days",
+            "desc": "Instabox - Pakkeskap — Leveres om 2–3 virkedager"
+          },
+          {
+            "pos": 4,
+            "provider": "Posten",
+            "cat": "competitor",
+            "price": 49,
+            "days": "—",
+            "desc": "Posten - Til Hentested — Leveres i løpet av 2 virkedager"
+          },
+          {
+            "pos": 5,
+            "provider": "Porterbuddy",
+            "cat": "instabee",
+            "price": 69,
+            "days": "—",
+            "desc": "Porterbuddy - Bestill før kl 11 og få levert samme virkedag (neste dag i regioner) — Leveres man, nov. 23 (17:00 - 22:00)"
+          },
+          {
+            "pos": 6,
+            "provider": "Postnord",
+            "cat": "competitor",
+            "price": 49,
+            "days": "—",
+            "desc": "Postnord - Pakkeautomat — Leveres i løpet av 2 virkedager"
+          },
+          {
+            "pos": 7,
+            "provider": "Helthjem",
+            "cat": "competitor",
+            "price": 39,
+            "days": "2–4 days",
+            "desc": "Helthjem - Til dørmatte/postkasse eller nærmeste utleveringssted — Leveres om 2–4 virkedager"
+          }
+        ],
+        "getinspired": [
+          {
+            "pos": 1,
+            "provider": "Hjem i Postkassen (Prioritert)",
+            "cat": "unknown",
+            "price": 99,
+            "days": "—",
+            "desc": "Hjem i Postkassen (Prioritert) — Levert mellom i morgen og torsdag 26. november"
+          },
+          {
+            "pos": 2,
+            "provider": "Hjem i Postkassen",
+            "cat": "unknown",
+            "price": 69,
+            "days": "—",
+            "desc": "Hjem i Postkassen — Levert mellom i morgen og fredag 27. november"
+          },
+          {
+            "pos": 3,
+            "provider": "Pakkeboks - Hent når du vil (Prioritert)",
+            "cat": "unknown",
+            "price": 99,
+            "days": "—",
+            "desc": "Pakkeboks - Hent når du vil (Prioritert) — Levert mellom i morgen og torsdag 26. november"
+          },
+          {
+            "pos": 4,
+            "provider": "Pakkeboks - Hent når du vil",
+            "cat": "unknown",
+            "price": 69,
+            "days": "—",
+            "desc": "Pakkeboks - Hent når du vil — Levert mellom i morgen og fredag 27. november"
+          },
+          {
+            "pos": 5,
+            "provider": "Hentested / Post i butikk (Prioritert)",
+            "cat": "unknown",
+            "price": 99,
+            "days": "—",
+            "desc": "Hentested / Post i butikk (Prioritert) — Levert mellom i morgen og torsdag 26. november"
+          },
+          {
+            "pos": 6,
+            "provider": "Hentested / Post i butikk",
+            "cat": "unknown",
+            "price": 79,
+            "days": "—",
+            "desc": "Hentested / Post i butikk — Levert mellom i morgen og fredag 27. november"
+          },
+          {
+            "pos": 7,
+            "provider": "Helthjem",
+            "cat": "competitor",
+            "price": 79,
+            "days": "—",
+            "desc": "Helthjem Hjemlevering — Levert mellom onsdag 25. november og fredag 27. november"
+          },
+          {
+            "pos": 8,
+            "provider": "Instabox",
+            "cat": "instabee",
+            "price": 79,
+            "days": "—",
+            "desc": "Instabox: Pakkeboks — Levert onsdag 25. november"
+          },
+          {
+            "pos": 9,
+            "provider": "Porterbuddy",
+            "cat": "instabee",
+            "price": 89,
+            "days": "—",
+            "desc": "Porterbuddy: Hjemlevering — Levert senest i morgen"
+          },
+          {
+            "pos": 10,
+            "provider": "Posten",
+            "cat": "competitor",
+            "price": 99,
+            "days": "—",
+            "desc": "Posten: Hjemlevering — Levert mellom i morgen og torsdag 26. november"
+          }
+        ],
+        "match": [
+          {
+            "pos": 1,
+            "provider": "Postnord",
+            "cat": "competitor",
+            "price": 59,
+            "days": "2–4 days",
+            "desc": "PostNord utleveringssted — Få varen sendt til ditt utleveringssted, 2-4 virkedagerPostNord utleveringssted Pakkeautomat Extra GrønlandsleiretGrønla"
+          },
+          {
+            "pos": 2,
+            "provider": "Porterbuddy",
+            "cat": "instabee",
+            "price": 89,
+            "days": "—",
+            "desc": "Porterbuddy — Vennligst velg tidspunkt for levering (bestill før kl 09:30 og få varen hjem samme dag) Porterbuddy"
+          },
+          {
+            "pos": 3,
+            "provider": "Hjemlevering",
+            "cat": "unknown",
+            "price": 89,
+            "days": "2–4 days",
+            "desc": "Hjemlevering — Få varen sendt til døren, 2-4 virkedagerHjemlevering"
+          },
+          {
+            "pos": 4,
+            "provider": "Levering til butikk",
+            "cat": "unknown",
+            "price": 0,
+            "days": "2–4 days",
+            "desc": "Levering til butikk — Hent i din butikk, 2-4 virkedager"
+          }
+        ],
+        "decades": [
+          {
+            "pos": 1,
+            "provider": "Postnord",
+            "cat": "competitor",
+            "price": 59,
+            "days": "2–4 days",
+            "desc": "PostNord utleveringssted — Få varen sendt til ditt utleveringssted, 2-4 virkedagerPostNord utleveringssted Pakkeautomat Extra GrønlandsleiretGrønla"
+          },
+          {
+            "pos": 2,
+            "provider": "Porterbuddy",
+            "cat": "instabee",
+            "price": 89,
+            "days": "—",
+            "desc": "Porterbuddy — Vennligst velg tidspunkt for levering (bestill før kl 09:30 og få varen hjem samme dag) Porterbuddy"
+          },
+          {
+            "pos": 3,
+            "provider": "Hjemlevering",
+            "cat": "unknown",
+            "price": 89,
+            "days": "2–4 days",
+            "desc": "Hjemlevering — Få varen sendt til døren, 2-4 virkedagerHjemlevering"
+          },
+          {
+            "pos": 4,
+            "provider": "Levering til butikk",
+            "cat": "unknown",
+            "price": 0,
+            "days": "2–4 days",
+            "desc": "Levering til butikk — Hent i din butikk, 2-4 virkedager"
+          }
+        ],
+        "vic": [
+          {
+            "pos": 1,
+            "provider": "Postnord",
+            "cat": "competitor",
+            "price": 59,
+            "days": "2–4 days",
+            "desc": "PostNord utleveringssted — Få varen sendt til ditt utleveringssted, 2-4 virkedagerPostNord utleveringssted Pakkeautomat Extra GrønlandsleiretGrønla"
+          },
+          {
+            "pos": 2,
+            "provider": "Porterbuddy",
+            "cat": "instabee",
+            "price": 89,
+            "days": "—",
+            "desc": "Porterbuddy — Vennligst velg tidspunkt for levering (bestill før kl 09:30 og få varen hjem samme dag) Porterbuddy"
+          },
+          {
+            "pos": 3,
+            "provider": "Hjemlevering",
+            "cat": "unknown",
+            "price": 89,
+            "days": "2–4 days",
+            "desc": "Hjemlevering — Få varen sendt til døren, 2-4 virkedagerHjemlevering"
+          },
+          {
+            "pos": 4,
+            "provider": "Levering til butikk",
+            "cat": "unknown",
+            "price": 0,
+            "days": "2–4 days",
+            "desc": "Levering til butikk — Hent i din butikk, 2-4 virkedager"
+          }
+        ],
+        "bjorklund": [
+          {
+            "pos": 1,
+            "provider": "Porterbuddy",
+            "cat": "instabee",
+            "price": 79,
+            "days": "—",
+            "desc": "Porterbuddy"
+          },
+          {
+            "pos": 2,
+            "provider": "Posten",
+            "cat": "competitor",
+            "price": 59,
+            "days": "—",
+            "desc": "Posten - Til hentested"
+          },
+          {
+            "pos": 3,
+            "provider": "Posten",
+            "cat": "competitor",
+            "price": 99,
+            "days": "—",
+            "desc": "Posten - Hjemlevering"
+          },
+          {
+            "pos": 4,
+            "provider": "Instabox",
+            "cat": "instabee",
+            "price": 59,
+            "days": "—",
+            "desc": "Instabox"
+          }
+        ],
+        "tise": [
+          {
+            "pos": 1,
+            "provider": "Instabox",
+            "cat": "instabee",
+            "price": 29,
+            "days": "1 day",
+            "desc": "Pakkeautomat",
+            "sizeTier": "Small"
+          },
+          {
+            "pos": 1,
+            "provider": "Instabox",
+            "cat": "instabee",
+            "price": 49,
+            "days": "1 day",
+            "desc": "Pakkeautomat",
+            "sizeTier": "Medium"
+          },
+          {
+            "pos": 1,
+            "provider": "Instabox",
+            "cat": "instabee",
+            "price": 89,
+            "days": "1 day",
+            "desc": "Pakkeautomat",
+            "sizeTier": "Large"
+          },
+          {
+            "pos": 2,
+            "provider": "Posten",
+            "cat": "competitor",
+            "price": null,
+            "days": "—",
+            "desc": "Posten/Helthjem",
+            "sizeTier": "Small"
+          },
+          {
+            "pos": 2,
+            "provider": "Posten",
+            "cat": "competitor",
+            "price": null,
+            "days": "—",
+            "desc": "Posten/Helthjem",
+            "sizeTier": "Medium"
+          },
+          {
+            "pos": 2,
+            "provider": "Posten",
+            "cat": "competitor",
+            "price": null,
+            "days": "—",
+            "desc": "Posten/Helthjem",
+            "sizeTier": "Large"
+          },
+          {
+            "pos": 3,
+            "provider": "Helthjem",
+            "cat": "competitor",
+            "price": null,
+            "days": "—",
+            "desc": "Posten/Helthjem",
+            "sizeTier": "Small"
+          },
+          {
+            "pos": 3,
+            "provider": "Helthjem",
+            "cat": "competitor",
+            "price": null,
+            "days": "—",
+            "desc": "Posten/Helthjem",
+            "sizeTier": "Medium"
+          }
+        ],
+        "ankerstjerne": [
+          {
+            "pos": 1,
+            "provider": "Instabox",
+            "cat": "instabee",
+            "price": 39,
+            "days": "—",
+            "desc": "Instabox Pakkeautomat Grønlandleiret Extra (i morgen ~18:30) — Grønlandsleiret 25A 0190 Oslo"
+          },
+          {
+            "pos": 2,
+            "provider": "Bring",
+            "cat": "competitor",
+            "price": 39,
+            "days": "—",
+            "desc": "Bring Pakke i postkassen"
+          },
+          {
+            "pos": 3,
+            "provider": "Postnord",
+            "cat": "competitor",
+            "price": 49,
+            "days": "—",
+            "desc": "Post Nord til nærmeste pakkeboks / Mypack small"
+          },
+          {
+            "pos": 4,
+            "provider": "Prøvepakke frakt",
+            "cat": "unknown",
+            "price": 49,
+            "days": "—",
+            "desc": "Prøvepakke frakt"
+          },
+          {
+            "pos": 5,
+            "provider": "Helthjem",
+            "cat": "competitor",
+            "price": 59,
+            "days": "—",
+            "desc": "Helt Hjem - levering til postkasse/dørmatte"
+          },
+          {
+            "pos": 6,
+            "provider": "Postnord",
+            "cat": "competitor",
+            "price": 59,
+            "days": "—",
+            "desc": "Post Nord til nærmeste hentested / MyPack Collect"
+          },
+          {
+            "pos": 7,
+            "provider": "Porterbuddy",
+            "cat": "instabee",
+            "price": 90,
+            "days": "—",
+            "desc": "Porterbuddy levert på døren - i morgen (tirsdag) 17:00-22:00"
+          },
+          {
+            "pos": 8,
+            "provider": "Porterbuddy",
+            "cat": "instabee",
+            "price": 90,
+            "days": "—",
+            "desc": "Porterbuddy levert på døren - om 2 dager (onsdag) 17:00-22:00"
+          },
+          {
+            "pos": 9,
+            "provider": "Porterbuddy",
+            "cat": "instabee",
+            "price": 90,
+            "days": "—",
+            "desc": "Porterbuddy levert på døren - om 3 dager (torsdag) 17:00-22:00"
+          }
+        ],
+        "telenor": []
+      },
+      "summaries": {
+        "villoid": [
+          "Instabox #3 (49 NOK), Porterbuddy #5 (69 NOK) — cheapest option: Posten 29 NOK (#1). 7 options.",
+          "Test product changed this week (Kaia Top, 1199 NOK; the 249 NOK variant used W43–W47 is sold out) — not like-for-like with W47. Same 7 options in the same positions; prices all lower than W47 (Instabox 89 → 49, Porterbuddy 89 → 69, Posten 69 → 29 / 89 → 49, Helthjem 79 → 39, Postnord 89 → 49), most likely because of the different product/basket value (unverified)."
+        ],
+        "getinspired": [
+          "Instabox #8 (79 NOK), Porterbuddy #9 (89 NOK) — cheapest option: Hjem i Postkassen 69 NOK (#2). 10 options.",
+          "10 options (W47: 9). New first option \"Hjem i Postkassen (Prioritert)\" 99 NOK added, so Instabox moves #7 → #8 and Porterbuddy #8 → #9; prices unchanged (Instabox 79, Porterbuddy 89). Test product differs from W47 (Meraki Hand Soap Linen Dew), so the extra option may be product-specific (unverified)."
+        ],
+        "match": [
+          "Porterbuddy #2 (89 NOK) — cheapest option: Levering til butikk 0 NOK (#4). 4 options.",
+          "No change from W47 (positions and prices identical)."
+        ],
+        "decades": [
+          "Porterbuddy #2 (89 NOK) — cheapest option: Levering til butikk 0 NOK (#4). 4 options.",
+          "No change from W47 (positions and prices identical)."
+        ],
+        "vic": [
+          "Porterbuddy #2 (89 NOK) — cheapest option: Levering til butikk 0 NOK (#4). 4 options.",
+          "No change from W47 (positions and prices identical)."
+        ],
+        "bjorklund": [
+          "Porterbuddy #1 (79 NOK), Instabox #4 (59 NOK) — cheapest option: Posten 59 NOK (#2). 4 options.",
+          "No change from W47 (positions and prices identical)."
+        ],
+        "ankerstjerne": [
+          "Instabox #1 (39 NOK), Porterbuddy #7 (90 NOK), Porterbuddy #8 (90 NOK), Porterbuddy #9 (90 NOK) — cheapest option: Instabox 39 NOK (#1). 9 options.",
+          "No change from W47 (positions and prices identical)."
+        ],
+        "tise": [
+          "Instabox #1 in all three size tiers. ✅ Large tier observed again this week.",
+          "Small 29 NOK, Medium 49 NOK, Large 89 NOK — all buyer-paid listings. Small and Medium unchanged from W47; Large was not observed in W47 (W46: 0 NOK seller-paid listing).",
+          "Posten + Helthjem available (Small + Medium); Large has Posten only — competitor prices need Norwegian IP to confirm."
+        ],
+        "telenor": [
+          "Permanent manual check — BankID blocks automation."
+        ]
+      },
+      "scanNotes": {
+        "villoid": "Shopify. 7 delivery options. Test product variant 58408187167060 (Kaia Top Dk Grey Mélange, 1199 NOK) — the previous variant 57198293516628 (249 NOK) was unavailable (cart add 422/429; Villoid rate-limited product listing requests). Not like-for-like with W47.",
+        "ankerstjerne": "Shopify. 9 delivery options.",
+        "match": "Automated scan, product https://www.matchfashion.no/dameklaer/topper-t-skjorter/agnais-t-skjorte-bb42bca2/fresh-salmon/ (succeeded on first attempt after the W47 script fix). Known flaky site.",
+        "decades": "Automated scan, product https://www.decades.no/herreklaer/t-skjorter-pique/cherry-t-skjorte/star-white/. Free shipping threshold at Decades is 800 NOK.",
+        "vic": "Automated scan, product https://www.vic.no/herreklaer/skjorter/keith-skjorte-2c553024/morel/ (succeeded on attempt 2).",
+        "bjorklund": "4 delivery options. Both Instabee brands present.",
+        "getinspired": "Klarna/Kustom iframe checkout. 10 options. Product: https://www.getinspired.no/beauty/hudpleie/kroppspleie/handsape/meraki-hand-soap-linen-dew-490-ml-mr-309771110-gronn",
+        "telenor": "Permanent manual check — BankID required at checkout.",
+        "tise": "Marketplace. Scanned via Tise API (one buyer-paid listing per size tier). Instabox: Small 29, Medium 49, Large 89 NOK. Competitor prices unavailable without Norwegian IP."
       }
     },
   };
